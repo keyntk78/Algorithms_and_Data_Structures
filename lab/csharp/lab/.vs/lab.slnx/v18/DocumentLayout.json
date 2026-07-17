@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\linked_list\\mysinglylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:linked_list\\mysinglylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\leedcode\\array_hashing\\l_242_valid_anagram\\valid_anagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:leedcode\\array_hashing\\l_242_valid_anagram\\valid_anagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Valid_Anagram.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\leedcode\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "RelativeDocumentMoniker": "leedcode\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\leedcode\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "RelativeToolTip": "leedcode\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T08:22:29.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MySinglyLinkedList.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\linked_list\\MySinglyLinkedList.cs",
+              "RelativeDocumentMoniker": "linked_list\\MySinglyLinkedList.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\linked_list\\MySinglyLinkedList.cs",
+              "RelativeToolTip": "linked_list\\MySinglyLinkedList.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAwwK0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T08:18:05.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

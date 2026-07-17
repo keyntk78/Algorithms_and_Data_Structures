@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\sort\\labsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:sort\\labsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\array_hashing\\l_238_product_of_array_except_self\\solution_product_of_array_except_self.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:array_hashing\\l_238_product_of_array_except_self\\solution_product_of_array_except_self.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\array_hashing\\l_347_top_k_frequent_elements\\solution_top_k_frequent_elements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:array_hashing\\l_347_top_k_frequent_elements\\solution_top_k_frequent_elements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\array_hashing\\l_1_two_sum\\twosum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:array_hashing\\l_1_two_sum\\twosum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\array_hashing\\l_49_group_annagrams\\group_annagrams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:array_hashing\\l_49_group_annagrams\\group_annagrams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|d:\\lerning\\algorithms_and_data_structures\\lab\\csharp\\lab\\array_hashing\\l_242_valid_anagram\\valid_anagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B680F9A-7A96-5EF0-042A-0862A0208C1E}|lab.csproj|solutionrelative:array_hashing\\l_242_valid_anagram\\valid_anagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Labsort.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\sort\\Labsort.cs",
+              "RelativeDocumentMoniker": "sort\\Labsort.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\sort\\Labsort.cs",
+              "RelativeToolTip": "sort\\Labsort.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T06:55:19.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Solution_Product_of_Array_Except_Self.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_238_Product_of_Array_Except_Self\\Solution_Product_of_Array_Except_Self.cs",
+              "RelativeDocumentMoniker": "array_hashing\\l_238_Product_of_Array_Except_Self\\Solution_Product_of_Array_Except_Self.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_238_Product_of_Array_Except_Self\\Solution_Product_of_Array_Except_Self.cs",
+              "RelativeToolTip": "array_hashing\\l_238_Product_of_Array_Except_Self\\Solution_Product_of_Array_Except_Self.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T06:10:01.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T05:34:56.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Solution_Top_K_Frequent_Elements.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_347_Top_K_Frequent_Elements\\Solution_Top_K_Frequent_Elements.cs",
+              "RelativeDocumentMoniker": "array_hashing\\l_347_Top_K_Frequent_Elements\\Solution_Top_K_Frequent_Elements.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_347_Top_K_Frequent_Elements\\Solution_Top_K_Frequent_Elements.cs",
+              "RelativeToolTip": "array_hashing\\l_347_Top_K_Frequent_Elements\\Solution_Top_K_Frequent_Elements.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T05:28:59.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Group_Annagrams.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_49_Group_Annagrams\\Group_Annagrams.cs",
+              "RelativeDocumentMoniker": "array_hashing\\l_49_Group_Annagrams\\Group_Annagrams.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_49_Group_Annagrams\\Group_Annagrams.cs",
+              "RelativeToolTip": "array_hashing\\l_49_Group_Annagrams\\Group_Annagrams.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T07:05:24.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TwoSum.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_1_Two_Sum\\TwoSum.cs",
+              "RelativeDocumentMoniker": "array_hashing\\l_1_Two_Sum\\TwoSum.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_1_Two_Sum\\TwoSum.cs",
+              "RelativeToolTip": "array_hashing\\l_1_Two_Sum\\TwoSum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T06:20:23.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Valid_Anagram.cs",
+              "DocumentMoniker": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "RelativeDocumentMoniker": "array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "ToolTip": "D:\\lerning\\Algorithms_and_Data_Structures\\lab\\csharp\\lab\\array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "RelativeToolTip": "array_hashing\\l_242_Valid_Anagram\\Valid_Anagram.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T06:05:42.211Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
